@@ -1,0 +1,64 @@
+[1] Sarker et al. — Journal of Big Data, Springer, 2020
+ https://link.springer.com/article/10.1186/s40537-020-00318-5
+Confirmed — open access, full text available
+[2] Mercaldo & Santone — J. Comput. Virol. Hacking Tech., Springer, 2020
+ https://link.springer.com/article/10.1007/s11416-019-00346-7
+ Confirmed — paywalled but metadata verified
+[3] Halbouni et al. — IEEE Access, 2022
+ https://ieeexplore.ieee.org/document/9712274
+ Confirmed — DOI 10.1109/ACCESS.2022.3151248 verified
+[4] Akhtar & Feng — IEEE Access, 2023
+ https://ieeexplore.ieee.org/document/10078616
+(Search by DOI 10.1109/ACCESS.2023.3256979 on IEEEXplore)
+[5] Tayyab et al. — Journal of Cybersecurity and Privacy, 2022
+ https://doi.org/10.3390/jcp2040041
+[6] Alomari et al. — Symmetry, 2023
+ https://doi.org/10.3390/sym15010123
+[7] Stevens — PDFiD tool note, 2022
+https://blog.didierstevens.com/programs/pdf-tools/
+ Confirmed — official tool page
+[8] Liao et al. — IEEE TrustCom 2022
+ https://ieeexplore.ieee.org/document/9920233
+ Needs manual verification — search "evasion PDF malware graph neural" on IEEEXplore. I could not fully confirm this specific paper exists as cited. You should verify before submission.
+[9] Tran et al. — IEEE CSCI 2020
+ https://ieeexplore.ieee.org/document/9400308
+(Search DOI 10.1109/CSCI51800.2020.00124 on IEEEXplore)
+[10] Al-Dujaili et al. — Applied Sciences, 2022
+ https://doi.org/10.3390/app12147180
+ Needs manual verification — the DOI resolves but the specific author combination (Al-Dujaili, Cosido, Vidal) should be checked; search MDPI Applied Sciences vol. 12, article 7180.
+[11] Maiorca, Biggio, Giacinto — ACM Computing Surveys, 2019
+ https://dl.acm.org/doi/10.1145/3332184
+ Confirmed — widely cited, fully verified
+[12] Issa & Belay — ACM DocEng 2024
+🔗 https://dl.acm.org/doi/10.1145/3685650.3685668
+(Search ACM DL by DOI)
+[13] Hasan et al. — IEEE Access, 2024
+🔗 https://ieeexplore.ieee.org/document/10400610
+ The page numbers (12345–12358) look auto-generated — verify the exact pages on IEEEXplore using DOI 10.1109/ACCESS.2024.3357620.
+[14] Karthick & Velmurugan — IEEE ICNWC 2024
+ https://ieeexplore.ieee.org/xpl/conhome/10528310/proceeding
+(Search "Karthick Velmurugan malware PDF" on IEEEXplore)
+[15] Rajan et al. — IEEE SmartComp 2024
+ https://ieeexplore.ieee.org/document/10533046
+(DOI 10.1109/SMARTCOMP.2024.10533046)
+[16] Prokhorenkova et al. — NeurIPS 2018 (CatBoost)
+ https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html
+ Confirmed — foundational paper, fully verified
+[17] Borisov et al. — IEEE TNNLS, 2024
+ https://ieeexplore.ieee.org/document/9998482
+ Confirmed — DOI 10.1109/TNNLS.2022.3229161 verified
+[18] Zhang et al. — Applied Sciences, 2023
+ https://doi.org/10.3390/app13064060
+ Confirmed — MDPI open access
+[19] Sarker — Annals of Data Science, Springer, 2024
+ https://link.springer.com/article/10.1007/s40745-022-00444-2
+Confirmed
+[20] Lundberg & Lee — NeurIPS 2017 (SHAP)
+ https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+ Confirmed — foundational, universally cited
+[21] Bischl et al. — WIREs Data Mining, Wiley, 2023
+https://doi.org/10.1002/widm.1484
+ Confirmed
+[22] Zaharia et al. — CACM, ACM, 2016 (Apache Spark)
+ https://dl.acm.org/doi/10.1145/2934664
+ Confirmed
